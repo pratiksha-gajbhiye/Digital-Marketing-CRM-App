@@ -1,0 +1,61 @@
+/* Client.css */
+.page {
+  margin-left: 260px;
+  padding: 24px 20px;
+  min-height: 100vh;
+  background-color: #f9f9f9;
+  color: #000;
+}
+
+.header-bar {
+  padding: 8px 12px;
+  background: #eee;
+  border-radius: 4px;
+  margin-bottom: 16px;
+  border: 1px solid #ddd;
+}
+
+.title {
+  font-weight: 700;
+  color: #333;
+}
+
+.sub-title {
+  color: #555;
+}
+
+.add-btn {
+  text-transform: none;
+  font-weight: 700;
+  border-radius: 4px;
+  background: #1976d2;
+  color: #fff;
+  padding: 6px 12px;
+  border: none;
+  cursor: pointer;
+}
+
+.table-container {
+  background-color: #fff;
+  border-radius: 4px;
+  border: 1px solid #ddd;
+}
+
+.table-header {
+  font-weight: 600;
+  background-color: #f0f0f0;
+}
+
+.table-cell {
+  border-bottom: 1px solid #ddd;
+}
+
+.dialog-content {
+  background-color: #fff;
+  color: #000;
+}
+
+.dialog-title {
+  font-weight: 700;
+  color: #1976d2;
+}
